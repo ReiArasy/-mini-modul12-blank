@@ -11,6 +11,7 @@ export class TasksService {
   }
 
   findAll() {
+    // Versi awal: daftar belum dibatasi agar perbaikan pagination terlihat saat praktikum.
     return this.prisma.task.findMany({ orderBy: { createdAt: 'desc' } });
   }
 }
